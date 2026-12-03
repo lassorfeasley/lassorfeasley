@@ -16,6 +16,6 @@ By day I build the investing platform at [Renewables.org](https://renewables.org
   </tr>
   <tr>
     <td width="50%"><a href="https://continuity.marketing"><img src="images/continuity-marketing.png" alt="Continuity Marketing"></a><br><b>Continuity Marketing</b>: an AI agent that creates social content in your brand’s voice</td>
-    <td width="50%"><a href="https://walking.lassor.com"><img src="https://raw.githubusercontent.com/lassorfeasley/Walking-Forward/main/docs/screenshot.png" alt="Walking Forward"></a><br><b>Walking Forward</b>: travel told through walking panoramas</td>
+    <td width="50%"><a href="https://webto.page"><img src="images/web-to-page.png" alt="Web to Page"></a><br><b>Web to Page</b>: send web articles to your Kindle with photos included</td>
   </tr>
 </table>

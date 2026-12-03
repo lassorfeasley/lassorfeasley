@@ -15,7 +15,7 @@ By day I build the investing platform at [Renewables.org](https://renewables.org
     <td width="50%"><a href="https://gracious.host"><img src="https://raw.githubusercontent.com/lassorfeasley/www.Gracious.host/main/docs/screenshot.png" alt="Gracious"></a><br><b>Gracious</b>: a booking calendar for your guest rooms</td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://www.seatbacksafety.com"><img src="https://raw.githubusercontent.com/lassorfeasley/www.SeatbackSafety.com/main/docs/screenshot.png" alt="Seatback Safety"></a><br><b>Seatback Safety</b>: an archive of 300+ airline safety cards</td>
+    <td width="50%"><a href="https://continuity.marketing"><img src="images/continuity-marketing.png" alt="Continuity Marketing"></a><br><b>Continuity Marketing</b>: an AI agent that creates social content in your brand’s voice</td>
     <td width="50%"><a href="https://walking.lassor.com"><img src="https://raw.githubusercontent.com/lassorfeasley/Walking-Forward/main/docs/screenshot.png" alt="Walking Forward"></a><br><b>Walking Forward</b>: travel told through walking panoramas</td>
   </tr>
 </table>
